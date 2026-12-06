@@ -29,13 +29,10 @@ int main()
 
     ClassB &refB = objB;
     ClassA2 objA2(refB);
-
-    objA2.setBinfo("Olion A2 asettama info");
-
+    objA2.setBinfo("Olion Agr asettama info");
     cout << "objB: " << objB.getInfo() << endl;
     cout << "objA2 " << objA2.getBinfo() << endl;
-
     cout << endl;
-
+    
     return 0;
 }
